@@ -1,0 +1,1 @@
+To save the file without exiting the editor, switch back to normal mode by pressing Esc, type :w and hit Enter.
